@@ -49,6 +49,8 @@ feature-depth = 1
 # added; a real vulnerability in this or any other crate is NEVER added to
 # this list — it fails the build. Mirror any entry in .cargo/audit.toml.
 ignore = [
+    { id = "RUSTSEC-2026-0440", reason = "astral-tokio-tar 0.6.x unmaintained (no CVE, dev-dependency only via testcontainers 0.27.3). No safe upgrade available; re-evaluate when testcontainers replaces astral-tokio-tar." },
+    { id = "RUSTSEC-2026-0543", reason = "chrono 0.4.x unmaintained (no CVE, all versions affected). Pulled transitively by optionstratlib, ironfix-*, option-chain-orderbook, and expiration_date. No safe upgrade available; re-evaluate when upstream crates migrate to jiff/time." },
 ]
 
 # ---------------------------------------------------------------------------

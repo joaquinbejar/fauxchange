@@ -19,4 +19,9 @@
 # distinct from an informational "unmaintained"/"notice") still fails
 # `cargo audit` by its own default behavior.
 [advisories]
-ignore = []
+ignore = [
+    # astral-tokio-tar unmaintained (dev-dep only via testcontainers). Mirrored in deny.toml.
+    "RUSTSEC-2026-0440",
+    # chrono unmaintained (no CVE; via optionstratlib, ironfix-*, option-chain-orderbook). Mirrored in deny.toml.
+    "RUSTSEC-2026-0543",
+]
