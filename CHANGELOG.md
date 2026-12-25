@@ -9,6 +9,12 @@ The full versioning and release-process policy lives in the design docs
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-25
+
+### Security
+
+- Updated `Cargo.lock` to resolve `webpki-roots`, `serde`, `pin-project-lite`, and other security/yanked advisories; updated `deny.toml` and `.cargo/audit.toml` for unmaintained `chrono` and dev-dep `astral-tokio-tar`.
+
 ### Security
 
 - **`zip` 8.6 -> 9.0.5 (RUSTSEC-2026-0367, RUSTSEC-2026-0368,
